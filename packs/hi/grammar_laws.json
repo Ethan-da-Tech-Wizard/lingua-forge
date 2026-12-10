@@ -1,0 +1,438 @@
+{
+  "owner_lang": "hi",
+  "default_l10n": "en",
+  "laws": {
+    "hi.syntax.sov_order": {
+      "id": "hi.syntax.sov_order",
+      "owner_lang": "hi",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["word_order", "clause", "core"],
+      "pattern": "Subject + Object/Complement + Verb (+ Auxiliary)",
+      "related_laws": ["en.syntax.svo_order"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "मैं पानी पीता हूँ।",
+          "transliteration": "Main paani peeta hoon.",
+          "gloss": "I water drink.M.SG am"
+        },
+        {
+          "id": "ex2",
+          "surface": "वह किताब पढ़ती है।",
+          "transliteration": "Vah kitaab padhti hai.",
+          "gloss": "She book read.F.SG is"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Subject–Object–Verb (SOV) Word Order",
+          "summary": "Hindi puts the main verb and auxiliary at the VERY END of the sentence.",
+          "explanation": "Unlike English (I drink water = SVO), Hindi places the object before the verb (I water drink = SOV). Always hold the verb + हूँ/है/हैं/हो until the end of the clause.",
+          "example_translations": {
+            "ex1": "I drink water.",
+            "ex2": "She reads a book."
+          }
+        },
+        "hi": {
+          "title": "कर्ता–कर्म–क्रिया (SOV) वाक्य क्रम",
+          "summary": "हिन्दी वाक्यों में मुख्य क्रिया और सहायक क्रिया वाक्य के अंत में आती हैं।",
+          "explanation": "अंग्रेज़ी के विपरीत, हिन्दी में पहले कर्ता, फिर कर्म, और सबसे अंत में क्रिया आती है। सहायक क्रिया (हूँ/है/हैं/हो) हमेशा मुख्य क्रिया के बाद अंत में रहती है।",
+          "example_translations": {
+            "ex1": "मैं पानी पीता हूँ। (I drink water.)",
+            "ex2": "वह किताब पढ़ती है। (She reads a book.)"
+          }
+        },
+        "hi-Latn": {
+          "title": "Subject–Object–Verb (SOV) Vaakya Order",
+          "summary": "Hindi mein main verb aur auxiliary (hoon/hai/hain) sentence ke bilkul end mein aate hain.",
+          "explanation": "English mein 'I drink water' (SVO) hota hai, par Hindi mein 'Main paani peeta hoon' (SOV) hota hai. Verb ko hamesha aakhir mein rakhein.",
+          "example_translations": {
+            "ex1": "Main paani peeta hoon. (I drink water.)",
+            "ex2": "Vah kitaab padhti hai. (She reads a book.)"
+          }
+        }
+      }
+    },
+    "hi.verb.copula_agreement": {
+      "id": "hi.verb.copula_agreement",
+      "owner_lang": "hi",
+      "domain": "morphology",
+      "cefr": "A1",
+      "tags": ["copula", "agreement", "hona"],
+      "pattern": "मैं -> हूँ | तू/यह/वह -> है | तुम -> हो | हम/आप/ये/वे -> हैं",
+      "related_laws": ["en.agreement.subject_verb"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "मैं ठीक हूँ।",
+          "transliteration": "Main theek hoon.",
+          "gloss": "I fine am"
+        },
+        {
+          "id": "ex2",
+          "surface": "आप अच्छे हैं।",
+          "transliteration": "Aap achhe hain.",
+          "gloss": "You(formal) good are"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Present Copula Agreement (हूँ / है / हो / हैं)",
+          "summary": "The final 'to be' verb must strictly match the subject pronoun.",
+          "explanation": "Use हूँ (hoon) ONLY with मैं (I). Use हो (ho) ONLY with तुम (informal you). Use है (hai) with singular वह/यह/तू/singular nouns. Use हैं (hain, with nasal dot) with plural हम/वे/ये and respectful आप.",
+          "example_translations": {
+            "ex1": "I am fine.",
+            "ex2": "You (formal) are good."
+          }
+        },
+        "hi": {
+          "title": "सहायक क्रिया सामंजस्य (हूँ / है / हो / हैं)",
+          "summary": "वर्तमान काल में 'होना' क्रिया का रूप कर्ता के अनुसार बदलता है।",
+          "explanation": "'मैं' के साथ हमेशा 'हूँ', 'तुम' के साथ 'हो', एकवचन (वह/यह) के साथ 'है', तथा बहुवचन (हम/वे/ये) और आदरसूचक 'आप' के साथ 'हैं' का प्रयोग होता है।",
+          "example_translations": {
+            "ex1": "मैं ठीक हूँ।",
+            "ex2": "आप अच्छे हैं।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Present Copula Matching (hoon / hai / ho / hain)",
+          "summary": "Sentence ke end wala hoon/hai/ho/hain hamesha subject ke hisaab se lagta hai.",
+          "explanation": "'Main' ke saath 'hoon', 'Tum' ke saath 'ho', singular (Vah/Yah) ke saath 'hai', aur plural (Hum/Ve) ya respectful 'Aap' ke saath 'hain' lagayein.",
+          "example_translations": {
+            "ex1": "Main theek hoon. (I am fine.)",
+            "ex2": "Aap achhe hain. (You are good.)"
+          }
+        }
+      }
+    },
+    "hi.case.oblique_before_postposition": {
+      "id": "hi.case.oblique_before_postposition",
+      "owner_lang": "hi",
+      "domain": "morphology",
+      "cefr": "A1",
+      "tags": ["oblique", "postposition", "case"],
+      "pattern": "Noun/Pronoun(OBLIQUE) + Postposition (में, पर, को, से, ने, का/की/के)",
+      "related_laws": ["hi.syntax.postpositions"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "लड़के को पानी दो।",
+          "transliteration": "Ladke ko paani do.",
+          "gloss": "boy.OBL to water give"
+        },
+        {
+          "id": "ex2",
+          "surface": "मुझे चाय चाहिए।",
+          "transliteration": "Mujhe chai chaahiye.",
+          "gloss": "to-me tea needed"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Oblique Case Before Postpositions",
+          "summary": "Masculine -आ (-aa) nouns and pronouns change form right before a postposition.",
+          "explanation": "Whenever a postposition (को, में, पर, से, ने, का) follows a masculine noun ending in -आ, change -आ to -ए (लड़का -> लड़के को, कमरा -> कमरे में). Pronouns also fuse or shift: मैं + को -> मुझे, वह + ने -> उसने, यह + में -> इसमें.",
+          "example_translations": {
+            "ex1": "Give water to the boy.",
+            "ex2": "I want tea."
+          }
+        },
+        "hi": {
+          "title": "परसर्ग से पहले तिर्यक (Oblique) रूप",
+          "summary": "कारक चिह्न (को, में, पर, से, ने) से पहले आकारांत पुल्लिंग संज्ञाएँ और सर्वनाम बदल जाते हैं।",
+          "explanation": "'लड़का को' गलत है — सही रूप 'लड़के को' है। इसी तरह 'कमरा में' -> 'कमरे में', 'मैं को' -> 'मुझे', 'वह ने' -> 'उसने' बनता है।",
+          "example_translations": {
+            "ex1": "लड़के को पानी दो।",
+            "ex2": "मुझे चाय चाहिए।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Postposition Se Pehle Oblique Case",
+          "summary": "Ko, mein, par, se, ne se pehle '-aa' wale masculine nouns '-e' ban jaate hain.",
+          "explanation": "'Ladka ko' galat hai, sahi hai 'Ladke ko'. 'Kamra mein' -> 'Kamre mein'. Pronouns bhi badalte hain: 'Main ko' -> 'Mujhe', 'Vah ne' -> 'Usne'.",
+          "example_translations": {
+            "ex1": "Ladke ko paani do. (Give water to the boy.)",
+            "ex2": "Mujhe chai chaahiye. (I want tea.)"
+          }
+        }
+      }
+    },
+    "hi.syntax.postpositions": {
+      "id": "hi.syntax.postpositions",
+      "owner_lang": "hi",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["postposition", "word_order"],
+      "pattern": "Noun + Postposition (घर में = house in)",
+      "related_laws": ["en.syntax.prepositions"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "मैं घर में हूँ।",
+          "transliteration": "Main ghar mein hoon.",
+          "gloss": "I house in am"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Postpositions Follow the Noun",
+          "summary": "Words like 'in' (में), 'on' (पर), 'from' (से), and 'to' (को) come AFTER the noun.",
+          "explanation": "English uses PRE-positions ('in the house'), while Hindi uses POST-positions ('घर में' = house in). Never place में/पर/से/को before the noun it governs.",
+          "example_translations": {
+            "ex1": "I am in the house."
+          }
+        },
+        "hi": {
+          "title": "परसर्ग (Postposition) संज्ञा के बाद आते हैं",
+          "summary": "'में', 'पर', 'से', 'को' जैसे कारक चिह्न हमेशा संज्ञा के बाद लगाए जाते हैं।",
+          "explanation": "अंग्रेज़ी में 'in house' होता है, पर हिन्दी में 'घर में' (संज्ञा + परसर्ग) सही क्रम है।",
+          "example_translations": {
+            "ex1": "मैं घर में हूँ।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Postpositions Noun Ke Baad Aate Hain",
+          "summary": "Mein (in), par (on), se (from), ko (to) hamesha noun ke baad lagte hain.",
+          "explanation": "English mein 'in house' bolte hain, Hindi mein 'ghar mein' (noun + postposition) bolte hain.",
+          "example_translations": {
+            "ex1": "Main ghar mein hoon. (I am in the house.)"
+          }
+        }
+      }
+    },
+    "hi.agreement.gender_number": {
+      "id": "hi.agreement.gender_number",
+      "owner_lang": "hi",
+      "domain": "morphology",
+      "cefr": "A1",
+      "tags": ["gender", "number", "agreement"],
+      "pattern": "Masc.Sg: -आ (-ता) | Fem: -ई (-ती) | Masc.Pl/Formal: -ए (-ते)",
+      "related_laws": [],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "लड़का अच्छा है।",
+          "transliteration": "Ladka achha hai.",
+          "gloss": "boy good.M.SG is"
+        },
+        {
+          "id": "ex2",
+          "surface": "लड़की अच्छी है।",
+          "transliteration": "Ladki achhi hai.",
+          "gloss": "girl good.F is"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Gender & Number Agreement (-आ / -ई / -ए)",
+          "summary": "Inflecting adjectives and habitual verbs match the gender and number of the subject.",
+          "explanation": "Masculine singular takes -आ / -ता (लड़का अच्छा है, मैं जाता हूँ). Feminine takes -ई / -ती (लड़की अच्छी है, वह जाती है). Masculine plural or respectful आप takes -ए / -ते (आप जाते हैं, लड़के अच्छे हैं).",
+          "example_translations": {
+            "ex1": "The boy is good.",
+            "ex2": "The girl is good."
+          }
+        },
+        "hi": {
+          "title": "लिंग और वचन सामंजस्य (-आ / -ई / -ए)",
+          "summary": "विशेषण और क्रिया के अंत संज्ञा के लिंग और वचन से मेल खाने चाहिए।",
+          "explanation": "पुल्लिंग एकवचन के लिए -आ/-ता (लड़का अच्छा है), स्त्रीलिंग के लिए -ई/-ती (लड़की अच्छी है), और बहुवचन/आदरसूचक के लिए -ए/-ते (आप अच्छे हैं) का उपयोग करें।",
+          "example_translations": {
+            "ex1": "लड़का अच्छा है।",
+            "ex2": "लड़की अच्छी है।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Gender Aur Number Matching (-aa / -ee / -e)",
+          "summary": "Adjectives aur habitual verbs subject ke gender aur number se match karte hain.",
+          "explanation": "Masculine singular: -aa/-ta (ladka achha hai). Feminine: -ee/-ti (ladki achhi hai). Plural ya respectful 'aap': -e/-te (aap achhe hain).",
+          "example_translations": {
+            "ex1": "Ladka achha hai.",
+            "ex2": "Ladki achhi hai."
+          }
+        }
+      }
+    },
+    "hi.syntax.negation_placement": {
+      "id": "hi.syntax.negation_placement",
+      "owner_lang": "hi",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["negation", "word_order"],
+      "pattern": "Subject + Object + नहीं + Verb (+ Auxiliary)",
+      "related_laws": ["en.syntax.do_support"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "मैं चाय नहीं पीता हूँ।",
+          "transliteration": "Main chai nahin peeta hoon.",
+          "gloss": "I tea not drink.M.SG am"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Negation Placement (नहीं Before the Verb)",
+          "summary": "Place नहीं (nahin) directly before the verb phrase, not at the start or after the copula.",
+          "explanation": "In Hindi statements, नहीं sits immediately before the verb (मैं नहीं जाता हूँ). In present habitual negatives, the final हूँ/है/हैं is often optionally dropped (मैं नहीं जाता). For commands, use मत (mat) instead of नहीं.",
+          "example_translations": {
+            "ex1": "I do not drink tea."
+          }
+        },
+        "hi": {
+          "title": "नकारात्मक शब्द 'नहीं' का स्थान",
+          "summary": "'नहीं' को हमेशा मुख्य क्रिया से ठीक पहले रखा जाता है।",
+          "explanation": "सामान्य नकारात्मक वाक्यों में 'नहीं' क्रिया से पहले आता है (मैं चाय नहीं पीता हूँ)। आज्ञार्थक वाक्यों में 'मत' का प्रयोग होता है।",
+          "example_translations": {
+            "ex1": "मैं चाय नहीं पीता हूँ।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Negation 'Nahin' Ki Sahi Jagah",
+          "summary": "'Nahin' ko hamesha verb se theek pehle lagayein, sentence ke end mein nahi.",
+          "explanation": "Sahi order hai: 'Main chai nahin peeta hoon.' Commands (imperatives) ke liye 'mat' use karein.",
+          "example_translations": {
+            "ex1": "Main chai nahin peeta hoon. (I do not drink tea.)"
+          }
+        }
+      }
+    },
+    "hi.syntax.question_formation": {
+      "id": "hi.syntax.question_formation",
+      "owner_lang": "hi",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["questions", "interrogative"],
+      "pattern": "Yes/No: क्या + Statement? | Wh-Question: Wh-word stays before the verb",
+      "related_laws": ["en.syntax.do_support"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "क्या आप हिन्दी बोलते हैं?",
+          "transliteration": "Kya aap hindi bolte hain?",
+          "gloss": "Q you Hindi speak.M.PL are?"
+        },
+        {
+          "id": "ex2",
+          "surface": "आप कहाँ रहते हैं?",
+          "transliteration": "Aap kahaan rahte hain?",
+          "gloss": "You where live.M.PL are?"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Yes/No 'क्या' & In-Situ Question Words",
+          "summary": "Put क्या at the start for yes/no questions; keep कहाँ/कब/क्यों/कैसे right before the verb.",
+          "explanation": "Hindi does NOT invert the verb to ask a question. For yes/no questions, simply prepend क्या to a normal statement. For wh-questions (where, when, why, how), place the question word right where the answer would sit (typically before the verb).",
+          "example_translations": {
+            "ex1": "Do you speak Hindi?",
+            "ex2": "Where do you live?"
+          }
+        },
+        "hi": {
+          "title": "प्रश्नवाचक वाक्य निर्माण ('क्या' और प्रश्न शब्द)",
+          "summary": "हाँ/नहीं प्रश्नों के लिए वाक्य की शुरुआत में 'क्या' लगाएँ; अन्य प्रश्न शब्द क्रिया से पहले रखें।",
+          "explanation": "हाँ/नहीं प्रश्न बनाने के लिए साधारण वाक्य के आगे 'क्या' जोड़ दें। कहाँ, कब, क्यों, कैसे जैसे शब्द उत्तर के स्थान पर (क्रिया से पहले) आते हैं।",
+          "example_translations": {
+            "ex1": "क्या आप हिन्दी बोलते हैं?",
+            "ex2": "आप कहाँ रहते हैं?"
+          }
+        },
+        "hi-Latn": {
+          "title": "Questions Banana ('Kya' aur Wh-Words)",
+          "summary": "Yes/No sawal ke liye shuru mein 'Kya' lagayein; kahaan/kab/kaise verb se pehle aate hain.",
+          "explanation": "Hindi mein verb ko aage nahi laate. Simple statement ke aage 'Kya' laga kar Yes/No question ban jaata hai.",
+          "example_translations": {
+            "ex1": "Kya aap hindi bolte hain? (Do you speak Hindi?)",
+            "ex2": "Aap kahaan rahte hain? (Where do you live?)"
+          }
+        }
+      }
+    },
+    "hi.case.ergative_ne": {
+      "id": "hi.case.ergative_ne",
+      "owner_lang": "hi",
+      "domain": "morphology",
+      "cefr": "A2",
+      "tags": ["ergative", "past_tense", "transitive"],
+      "pattern": "Subject(OBL) + ने + Object + Verb(agrees with Object)",
+      "related_laws": ["hi.case.oblique_before_postposition"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "मैंने किताब पढ़ी।",
+          "transliteration": "Maine kitaab padhi.",
+          "gloss": "I.ERG book(F) read.F.SG"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Ergative 'ने' in Completed Past Transitive Verbs",
+          "summary": "With completed transitive actions, mark the subject with ने and match the verb to the OBJECT.",
+          "explanation": "When a transitive verb (खाना, पढ़ना, देखना, करना) is in the simple past, the subject takes ने (मैं -> मैंने, वह -> उसने) and the verb agrees with the object's gender/number (किताब is feminine -> पढ़ी).",
+          "example_translations": {
+            "ex1": "I read a book."
+          }
+        },
+        "hi": {
+          "title": "सकर्मक भूतकाल में 'ने' कारक का प्रयोग",
+          "summary": "पूर्ण भूतकाल की सकर्मक क्रिया में कर्ता के साथ 'ने' लगता है और क्रिया कर्म के अनुसार बदलती है।",
+          "explanation": "'मैंने किताब पढ़ी' में 'किताब' स्त्रीलिंग है, इसलिए क्रिया 'पढ़ी' हुई।",
+          "example_translations": {
+            "ex1": "मैंने किताब पढ़ी।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Past Transitive Mein 'Ne' Ka Niyam",
+          "summary": "Completed transitive past tense mein subject ke saath 'ne' lagta hai aur verb OBJECT se match karta hai.",
+          "explanation": "'Maine kitaab padhi' mein 'kitaab' feminine hai, isliye verb 'padhi' hua (subject chahe male ho ya female).",
+          "example_translations": {
+            "ex1": "Maine kitaab padhi. (I read a book.)"
+          }
+        }
+      }
+    },
+    "hi.script.danda_punctuation": {
+      "id": "hi.script.danda_punctuation",
+      "owner_lang": "hi",
+      "domain": "orthography",
+      "cefr": "A1",
+      "tags": ["punctuation", "devanagari"],
+      "pattern": "Statement ends with । (Purn Viram), Question ends with ?",
+      "related_laws": [],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "मेरा नाम ईथन है।",
+          "transliteration": "Mera naam Ethan hai.",
+          "gloss": "My name Ethan is."
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Devanagari Full Stop — Purn Viram (।)",
+          "summary": "Hindi statements end with a vertical bar '।' (U+0964) instead of a period '.'.",
+          "explanation": "Use '।' (Purn Viram) at the end of Hindi declarative sentences. Question marks '?' and exclamation marks '!' are shared with English.",
+          "example_translations": {
+            "ex1": "My name is Ethan."
+          }
+        },
+        "hi": {
+          "title": "पूर्ण विराम (।) का प्रयोग",
+          "summary": "हिन्दी के सामान्य वाक्यों के अंत में बिंदु (.) नहीं, बल्कि पूर्ण विराम (।) लगाया जाता है।",
+          "explanation": "प्रश्नों के लिए '?' और सामान्य वाक्यों के लिए '।' का प्रयोग करें।",
+          "example_translations": {
+            "ex1": "मेरा नाम ईथन है।"
+          }
+        },
+        "hi-Latn": {
+          "title": "Devanagari Full Stop — Purn Viram (।)",
+          "summary": "Devanagari sentences ke end mein dot '.' ki jagah vertical line '।' lagate hain.",
+          "explanation": "Normal Hindi statement ke end mein '।' lagayein; questions ke liye '?' use karein.",
+          "example_translations": {
+            "ex1": "Mera naam Ethan hai. (My name is Ethan.)"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "lang_code": "en",
+  "strings": {
+    "app.title": "LinguaForge",
+    "app.subtitle": "Offline Universal Language Engine",
+    "label.ui_lang": "App Language",
+    "label.target_lang": "Translate To",
+    "nav.course": "1-Hour Crash Course",
+    "nav.dictionary": "Dictionary & Translate",
+    "nav.grammar": "Grammar Laws & Checker",
+    "nav.builder": "Sentence Builder",
+    "nav.chat": "Bilingual Chat",
+    "btn.translate": "Translate Offline",
+    "btn.search": "Search Dictionary",
+    "btn.validate": "Check Grammar",
+    "btn.build": "Build Valid Sentence",
+    "btn.create_room": "Create 1-Use Key Room",
+    "btn.join_room": "Join with 1-Use Key",
+    "status.offline_ready": "100% Offline Ready",
+    "verdict.valid": "GRAMMATICALLY VALID",
+    "verdict.invalid": "STRUCTURE ISSUE DETECTED"
+  }
+}

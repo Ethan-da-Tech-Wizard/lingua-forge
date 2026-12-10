@@ -1,0 +1,23 @@
+{
+  "lang_code": "hi-Latn",
+  "strings": {
+    "app.title": "LinguaForge (Hinglish)",
+    "app.subtitle": "Offline Universal Bhaasha Engine",
+    "label.ui_lang": "App Bhaasha",
+    "label.target_lang": "Translate To",
+    "nav.course": "1-Hour Crash Course",
+    "nav.dictionary": "Shabdkosh & Translate",
+    "nav.grammar": "Grammar Niyam & Checker",
+    "nav.builder": "Vaakya Builder",
+    "nav.chat": "Bilingual Chat",
+    "btn.translate": "Offline Translate Karein",
+    "btn.search": "Dictionary Khojein",
+    "btn.validate": "Grammar Check Karein",
+    "btn.build": "Sahi Vaakya Banayein",
+    "btn.create_room": "1-Use Key Room Banayein",
+    "btn.join_room": "1-Use Key Se Judein",
+    "status.offline_ready": "100% Offline Ready",
+    "verdict.valid": "GRAMMAR BILKUL SAHI HAI",
+    "verdict.invalid": "STRUCTURE MEIN GALTI MILI"
+  }
+}

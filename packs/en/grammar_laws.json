@@ -1,0 +1,228 @@
+{
+  "owner_lang": "en",
+  "default_l10n": "en",
+  "laws": {
+    "en.syntax.svo_order": {
+      "id": "en.syntax.svo_order",
+      "owner_lang": "en",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["word_order", "core"],
+      "pattern": "Subject + Verb + Object",
+      "related_laws": ["hi.syntax.sov_order"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "I drink water.",
+          "transliteration": "",
+          "gloss": "Subj Verb Obj"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Subject–Verb–Object (SVO) Word Order",
+          "summary": "English places the verb immediately after the subject and before the object.",
+          "explanation": "Unlike Hindi (SOV), standard English declarative sentences follow Subject + Verb + Object: 'I drink water', not 'I water drink'.",
+          "example_translations": { "ex1": "I drink water." }
+        },
+        "hi": {
+          "title": "कर्ता–क्रिया–कर्म (SVO) वाक्य क्रम",
+          "summary": "अंग्रेज़ी में क्रिया कर्ता के तुरंत बाद और कर्म से पहले आती है।",
+          "explanation": "हिन्दी के विपरीत (मैं पानी पीता हूँ), अंग्रेज़ी में क्रम Subject + Verb + Object होता है: 'I drink water' (मैं पीता हूँ पानी)।",
+          "example_translations": { "ex1": "मैं पानी पीता हूँ।" }
+        },
+        "hi-Latn": {
+          "title": "Subject–Verb–Object (SVO) Word Order",
+          "summary": "English mein verb hamesha subject ke turant baad aur object se pehle aata hai.",
+          "explanation": "Hindi mein 'Main paani peeta hoon' (SOV) hota hai, par English mein 'I drink water' (SVO) hota hai.",
+          "example_translations": { "ex1": "Main paani peeta hoon." }
+        }
+      }
+    },
+    "en.agreement.subject_verb": {
+      "id": "en.agreement.subject_verb",
+      "owner_lang": "en",
+      "domain": "morphology",
+      "cefr": "A1",
+      "tags": ["agreement", "verb", "present"],
+      "pattern": "I am/go | He/She/It is/goes | We/You/They are/go",
+      "related_laws": ["hi.verb.copula_agreement"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "I am fine. She reads a book.",
+          "transliteration": "",
+          "gloss": "1SG.be / 3SG.V+s"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Subject–Verb Agreement",
+          "summary": "Present tense verbs must agree with the subject's person and number.",
+          "explanation": "Use 'am' with 'I', 'is' with 'he/she/it', and 'are' with 'we/you/they'. For regular verbs in simple present, add -s/-es for 3rd-person singular ('He goes', 'She reads').",
+          "example_translations": { "ex1": "I am fine. She reads a book." }
+        },
+        "hi": {
+          "title": "कर्ता–क्रिया सामंजस्य (Subject–Verb Agreement)",
+          "summary": "वर्तमान काल में क्रिया को कर्ता के वचन और पुरुष के अनुसार बदलना आवश्यक है।",
+          "explanation": "'I' के साथ 'am', 'He/She/It' के साथ 'is' (और क्रिया में -s/-es जैसे goes/reads), तथा 'We/You/They' के साथ 'are' का प्रयोग करें।",
+          "example_translations": { "ex1": "मैं ठीक हूँ। वह किताब पढ़ती है।" }
+        },
+        "hi-Latn": {
+          "title": "Subject–Verb Agreement",
+          "summary": "Present tense mein verb ko subject ke hisaab se match karna zaroori hai.",
+          "explanation": "'I' ke saath 'am', 'He/She/It' ke saath 'is' (ya verb mein -s/-es jaise 'goes'), aur 'We/You/They' ke saath 'are' lagayein.",
+          "example_translations": { "ex1": "Main theek hoon. Vah kitaab padhti hai." }
+        }
+      }
+    },
+    "en.determiner.a_vs_an": {
+      "id": "en.determiner.a_vs_an",
+      "owner_lang": "en",
+      "domain": "phonology",
+      "cefr": "A1",
+      "tags": ["articles", "determiner"],
+      "pattern": "'an' before vowel sounds (a, e, i, o, u) | 'a' before consonant sounds",
+      "related_laws": [],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "An apple and a book.",
+          "transliteration": "",
+          "gloss": "INDEF.V apple and INDEF.C book"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Indefinite Articles: 'a' vs 'an'",
+          "summary": "Use 'an' before words starting with a vowel sound and 'a' before consonant sounds.",
+          "explanation": "Say 'an apple', 'an hour' (silent h), and 'a book', 'a university' (starts with 'y' sound).",
+          "example_translations": { "ex1": "An apple and a book." }
+        },
+        "hi": {
+          "title": "अनिश्चित उपपद: 'a' बनाम 'an'",
+          "summary": "स्वर ध्वनि (a, e, i, o, u) से शुरू होने वाले शब्दों से पहले 'an' और व्यंजन ध्वनि से पहले 'a' लगाएँ।",
+          "explanation": "जैसे: 'an apple', 'an orange', पर 'a book', 'a house'।",
+          "example_translations": { "ex1": "एक सेब और एक किताब।" }
+        },
+        "hi-Latn": {
+          "title": "'a' aur 'an' Ka Niyam",
+          "summary": "Vowel sound (a, e, i, o, u) se pehle 'an' aur consonant sound se pehle 'a' lagayein.",
+          "explanation": "Jaise 'an apple' aur 'a book'. Hindi mein aisa article nahi hota, isliye English mein iska dhyan rakhein.",
+          "example_translations": { "ex1": "Ek seb aur ek kitaab." }
+        }
+      }
+    },
+    "en.syntax.do_support": {
+      "id": "en.syntax.do_support",
+      "owner_lang": "en",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["negation", "questions", "auxiliary"],
+      "pattern": "Subject + do/does not + Base Verb | Do/Does + Subject + Base Verb?",
+      "related_laws": ["hi.syntax.negation_placement", "hi.syntax.question_formation"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "I do not drink tea. Do you speak Hindi?",
+          "transliteration": "",
+          "gloss": "Subj DO NOT V / DO Subj V?"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Auxiliary Do-Support in Negatives & Questions",
+          "summary": "English requires 'do/does' (not bare 'no') to negate or question main verbs.",
+          "explanation": "Say 'I do not go' (never 'I no go') and 'Does he read?' (never 'He reads?'). After 'does', return the main verb to its base form ('Does he go', not 'Does he goes').",
+          "example_translations": { "ex1": "I do not drink tea. Do you speak Hindi?" }
+        },
+        "hi": {
+          "title": "नकारात्मक और प्रश्नों में सहायक क्रिया 'do/does'",
+          "summary": "अंग्रेज़ी में मुख्य क्रिया को नकारात्मक बनाने या प्रश्न पूछने के लिए 'do/does' का उपयोग अनिवार्य है।",
+          "explanation": "'I no go' गलत है; सही रूप 'I do not go' है। 'Does' के बाद मुख्य क्रिया का मूल रूप (base form) आता है।",
+          "example_translations": { "ex1": "मैं चाय नहीं पीता। क्या आप हिन्दी बोलते हैं?" }
+        },
+        "hi-Latn": {
+          "title": "Negatives aur Questions Mein 'do/does' Ka Use",
+          "summary": "English mein 'no' seedha verb ke aage nahi lagta — 'do not' ya 'does not' lagana padta hai.",
+          "explanation": "'I no go' galat hai, sahi hai 'I do not go'. 'Does' ke baad verb mein '-s' nahi lagta ('Does he go?').",
+          "example_translations": { "ex1": "Main chai nahin peeta. Kya aap Hindi bolte hain?" }
+        }
+      }
+    },
+    "en.syntax.prepositions": {
+      "id": "en.syntax.prepositions",
+      "owner_lang": "en",
+      "domain": "syntax",
+      "cefr": "A1",
+      "tags": ["preposition", "word_order"],
+      "pattern": "Preposition + Noun (in the house)",
+      "related_laws": ["hi.syntax.postpositions"],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "I am in the house.",
+          "transliteration": "",
+          "gloss": "I am in the house"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Prepositions Precede the Noun",
+          "summary": "Words like 'in', 'on', 'to', and 'from' always come BEFORE the noun.",
+          "explanation": "English is prepositional ('in the house', 'on the table'), the mirror opposite of Hindi postpositions ('घर में').",
+          "example_translations": { "ex1": "I am in the house." }
+        },
+        "hi": {
+          "title": "पूर्वसर्ग (Preposition) संज्ञा से पहले आते हैं",
+          "summary": "'in', 'on', 'to', 'from' हमेशा संज्ञा से पहले लगाए जाते हैं।",
+          "explanation": "हिन्दी में 'घर में' होता है, पर अंग्रेज़ी में 'in the house' (पूर्वसर्ग + संज्ञा) होता है।",
+          "example_translations": { "ex1": "मैं घर में हूँ।" }
+        },
+        "hi-Latn": {
+          "title": "Prepositions Noun Se Pehle Aate Hain",
+          "summary": "'in', 'on', 'to', 'from' hamesha noun se pehle lagte hain.",
+          "explanation": "Hindi mein 'ghar mein' hota hai, par English mein 'in the house' hota hai.",
+          "example_translations": { "ex1": "Main ghar mein hoon." }
+        }
+      }
+    },
+    "en.syntax.no_double_negative": {
+      "id": "en.syntax.no_double_negative",
+      "owner_lang": "en",
+      "domain": "syntax",
+      "cefr": "A2",
+      "tags": ["negation"],
+      "pattern": "Use one negative per clause ('do not know anything', not 'do not know nothing')",
+      "related_laws": [],
+      "examples": [
+        {
+          "id": "ex1",
+          "surface": "I do not know anything.",
+          "transliteration": "",
+          "gloss": "Subj DO NOT know anything"
+        }
+      ],
+      "l10n": {
+        "en": {
+          "title": "Standard Single Negation",
+          "summary": "Avoid combining two negative words (like 'don't' + 'nothing') in one standard clause.",
+          "explanation": "Pair 'not/don't' with 'any-' words: 'I don't know anything', 'I don't have any money'.",
+          "example_translations": { "ex1": "I do not know anything." }
+        },
+        "hi": {
+          "title": "एकल नकारात्मकता (दोहरे नकारात्मक से बचें)",
+          "summary": "मानक अंग्रेज़ी में एक ही उपवाक्य में दो नकारात्मक शब्दों (don't + nothing) का प्रयोग न करें।",
+          "explanation": "'I don't know nothing' की जगह 'I don't know anything' लिखें।",
+          "example_translations": { "ex1": "मैं कुछ नहीं जानता।" }
+        },
+        "hi-Latn": {
+          "title": "Double Negative Se Bachein",
+          "summary": "Standard English mein ek sentence mein do negative words ('don't' + 'nothing') saath nahi lagate.",
+          "explanation": "'I don't know nothing' ki jagah 'I don't know anything' bolein.",
+          "example_translations": { "ex1": "Main kuch nahi jaanta." }
+        }
+      }
+    }
+  }
+}

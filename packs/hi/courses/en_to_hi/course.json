@@ -1,0 +1,157 @@
+{
+  "course_id": "en_to_hi",
+  "source_lang": "en",
+  "target_lang": "hi",
+  "audience_label": "For English Speakers Learning Hindi (en → hi)",
+  "title": "1-Hour Practical Hindi Crash Course (Read, Type & Speak)",
+  "subtitle": "Zero school fluff. Master the Devanagari pattern, type Hindi phonetically in minutes, and build real sentences deterministically.",
+  "duration_minutes": 60,
+  "modules": [
+    {
+      "id": "m1_script_hacks",
+      "time_range": "0:00 – 0:15",
+      "title": "Devanagari Decoded: The 5×5 Mouth Map & Vowel Matras",
+      "goal": "Read Hindi logically instead of memorizing 46 random shapes.",
+      "sections": [
+        {
+          "heading": "1. The Secret: Devanagari is 100% Phonetic",
+          "body": "Unlike English ('tough', 'though', 'through'), Hindi is spelled EXACTLY how it sounds. Every consonant carries a built-in short 'a' (uh) sound unless you attach a vowel sign (matra) or silence it with a halant (्)."
+        },
+        {
+          "heading": "2. The 5×5 Consonant Grid (Organized by Mouth Position!)",
+          "body": "Each row moves from the back of your throat to your lips. Notice the puff-of-air pairs: k/kh, g/gh, p/ph, b/bh!",
+          "table": [
+            ["Position", "Unaspirated", "Puff (+h)", "Voiced", "Voiced +h", "Nasal"],
+            ["Throat (Velar)", "क (k)", "ख (kh)", "ग (g)", "घ (gh)", "ङ (ng)"],
+            ["Roof (Palatal)", "च (ch)", "छ (chh)", "ज (j)", "झ (jh)", "ञ (ny)"],
+            ["Curled Tongue (Retroflex)", "ट (T)", "ठ (Th)", "ड (D)", "ढ (Dh)", "ण (N)"],
+            ["Teeth (Dental)", "त (t)", "थ (th)", "द (d)", "ध (dh)", "न (n)"],
+            ["Lips (Labial)", "प (p)", "फ (ph)", "ब (b)", "भ (bh)", "म (m)"]
+          ]
+        },
+        {
+          "heading": "3. Vowel Matras (Attach to Any Consonant, Example: क)",
+          "body": "Standalone vowels appear at the start of words. After a consonant, they shrink into compact flags called matras:",
+          "table": [
+            ["Sound", "Standalone", "Matra on क", "Typing Key"],
+            ["a (uh)", "अ", "क (ka)", "ka"],
+            ["aa (father)", "आ", "का (kaa)", "kaa"],
+            ["i (sit)", "इ", "कि (ki)", "ki"],
+            ["ee (see)", "ई", "की (kee)", "kee"],
+            ["u (put)", "उ", "कु (ku)", "ku"],
+            ["oo (food)", "ऊ", "कू (koo)", "koo"],
+            ["e (say)", "ए", "के (ke)", "ke"],
+            ["ai (cat/hey)", "ऐ", "कै (kai)", "kai"],
+            ["o (go)", "ओ", "को (ko)", "ko"],
+            ["au (law)", "औ", "कौ (kau)", "kau"]
+          ]
+        },
+        {
+          "heading": "4. The Halant (्) Half-Letter Hack",
+          "body": "Want to glue two consonants together with no vowel between them (like 'kya' = क्या or 'namaste' = नमस्ते)? Putting a halant (्) after a consonant cuts off its 'a' and turns it into a half-letter: क् + या = क्या (kya), स् + ते = स्ते (ste)."
+        }
+      ],
+      "drills": [
+        { "prompt": "Type 'namaste' (hello)", "hint_latin": "namaste", "expected_deva": "नमस्ते" },
+        { "prompt": "Type 'paani' (water)", "hint_latin": "paani", "expected_deva": "पानी" },
+        { "prompt": "Type 'kitaab' (book)", "hint_latin": "kitaab", "expected_deva": "किताब" }
+      ]
+    },
+    {
+      "id": "m2_typing_bootcamp",
+      "time_range": "0:15 – 0:30",
+      "title": "Type Hindi Fast: Live Phonetic Keyboard Bootcamp",
+      "goal": "Type any Hindi word using your normal English keyboard with zero memorization of InScript.",
+      "sections": [
+        {
+          "heading": "1. Phonetic Typing Rules (Takes 60 Seconds to Learn)",
+          "body": "In LinguaForge's built-in Phonetic IME, just type how the word sounds: double vowels for long sounds ('aa', 'ee', 'oo'), add 'h' for puff sounds ('kh', 'gh', 'chh', 'th', 'dh', 'ph', 'bh'), and use '.' for the Hindi full stop '।'. Use capital T/D/N when you specifically want curled-tongue retroflex letters (ट/ड/ण)."
+        },
+        {
+          "heading": "2. High-Frequency Shortcuts You'll Use Every Minute",
+          "body": "main → मैं | hoon → हूँ | hai → है | hain → हैं | ho → हो | kya → क्या | nahin → नहीं | haan → हाँ | aap → आप | tum → तुम | mujhe → मुझे | theek → ठीक"
+        }
+      ],
+      "drills": [
+        { "prompt": "Type: I am fine.", "hint_latin": "main theek hoon.", "expected_deva": "मैं ठीक हूँ।" },
+        { "prompt": "Type: How are you? (formal)", "hint_latin": "aap kaise hain?", "expected_deva": "आप कैसे हैं?" },
+        { "prompt": "Type: Thank you", "hint_latin": "dhanyavaad", "expected_deva": "धन्यवाद" },
+        { "prompt": "Type: I want water.", "hint_latin": "mujhe paani chaahiye.", "expected_deva": "मुझे पानी चाहिए।" }
+      ]
+    },
+    {
+      "id": "m3_sentence_skeletons",
+      "time_range": "0:30 – 0:45",
+      "title": "The 8 Core Sentence Skeletons (Grammar Without School Jargon)",
+      "goal": "Build 80% of everyday Hindi sentences accurately on the first try.",
+      "law_ids": [
+        "hi.syntax.sov_order",
+        "hi.verb.copula_agreement",
+        "hi.syntax.postpositions",
+        "hi.case.oblique_before_postposition",
+        "hi.agreement.gender_number",
+        "hi.syntax.negation_placement",
+        "hi.syntax.question_formation"
+      ],
+      "sections": [
+        {
+          "heading": "Skeleton 1: The SOV Flip",
+          "body": "Always put the verb LAST. English: 'I drink water.' → Hindi: 'मैं पानी पीता हूँ।' (I + water + drink + am)."
+        },
+        {
+          "heading": "Skeleton 2: The 4-Way Copula Lock",
+          "body": "मैं → हूँ (am) | तुम → हो (are, informal) | वह/यह → है (is) | हम/आप/वे → हैं (are, plural/respectful)."
+        },
+        {
+          "heading": "Skeleton 3: Postpositions & Oblique Shift",
+          "body": "Put 'in' (में), 'on' (पर), 'to' (को), 'from' (से) AFTER the noun: 'घर में' (in the house). If a masculine noun ends in -आ, shift it to -ए before a postposition: 'कमरा' → 'कमरे में' (in the room)."
+        },
+        {
+          "heading": "Skeleton 4: Instant 'I want / need' Hack (मुझे ... चाहिए)",
+          "body": "Don't conjugate anything! Just drop ANY noun into: मुझे [THING] चाहिए। → मुझे चाय चाहिए। (I want tea.) | मुझे मदद चाहिए। (I need help.)"
+        },
+        {
+          "heading": "Skeleton 5: Instant Questions & Negatives",
+          "body": "Put 'क्या' at the start for Yes/No questions: 'क्या आप हिन्दी बोलते हैं?' Put 'नहीं' right before the verb to negate: 'मैं चाय नहीं पीता हूँ।'"
+        }
+      ],
+      "drills": [
+        { "prompt": "Build: I drink water. (masculine speaker)", "hint_latin": "main paani peeta hoon.", "expected_deva": "मैं पानी पीता हूँ।" },
+        { "prompt": "Build: Do you speak Hindi? (formal)", "hint_latin": "kya aap hindi bolte hain?", "expected_deva": "क्या आप हिन्दी बोलते हैं?" },
+        { "prompt": "Build: I am in the house.", "hint_latin": "main ghar mein hoon.", "expected_deva": "मैं घर में हूँ।" }
+      ]
+    },
+    {
+      "id": "m4_survival_fluency",
+      "time_range": "0:45 – 1:00",
+      "title": "Real-World Survival Fluency & Conversation Scripts",
+      "goal": "Hold a polite, fluid real-world conversation immediately.",
+      "sections": [
+        {
+          "heading": "1. The 3 Levels of 'You' (Never Accidentally Be Rude)",
+          "body": "Always default to आप (aap + हैं) with strangers, elders, and anyone you want to respect. Use तुम (tum + हो) with close friends/peers. Reserve तू (tu + है) only for very close family/children."
+        },
+        {
+          "heading": "2. 10 Essential Survival Phrases",
+          "table": [
+            ["English", "Devanagari", "Hinglish"],
+            ["Hello / Greetings", "नमस्ते", "namaste"],
+            ["How are you?", "आप कैसे हैं?", "aap kaise hain?"],
+            ["I am fine, thank you.", "मैं ठीक हूँ, धन्यवाद।", "main theek hoon, dhanyavaad."],
+            ["What is your name?", "आपका नाम क्या है?", "aapka naam kya hai?"],
+            ["My name is ...", "मेरा नाम ... है।", "mera naam ... hai."],
+            ["I am learning Hindi.", "मैं हिन्दी सीख रहा हूँ।", "main hindi seekh raha hoon."],
+            ["Please speak slowly.", "कृपया धीरे बोलिए।", "kripya dheere boliye."],
+            ["I did not understand.", "मुझे समझ नहीं आया।", "mujhe samajh nahin aaya."],
+            ["How much is this?", "यह कितने का है?", "yah kitne ka hai?"],
+            ["See you later!", "फिर मिलेंगे!", "phir milenge!"]
+          ]
+        }
+      ],
+      "drills": [
+        { "prompt": "Type: What is your name?", "hint_latin": "aapka naam kya hai?", "expected_deva": "आपका नाम क्या है?" },
+        { "prompt": "Type: Please speak slowly.", "hint_latin": "kripya dheere boliye.", "expected_deva": "कृपया धीरे बोलिए।" }
+      ]
+    }
+  ]
+}

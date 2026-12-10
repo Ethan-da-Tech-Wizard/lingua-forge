@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "pack_version": "0.1.0",
+  "lang_code": "hi",
+  "bcp47": "hi-Deva",
+  "name_native": "हिन्दी",
+  "name_en": "Hindi",
+  "script": "Deva",
+  "direction": "ltr",
+  "capabilities": {
+    "ui": true,
+    "target": true,
+    "grammar_validator": true,
+    "sentence_builder": true,
+    "transliteration_variants": ["hi-Latn"]
+  },
+  "fallback_chain": ["hi-Latn", "en"],
+  "translation_backends": {
+    "argos_code": "hi"
+  }
+}

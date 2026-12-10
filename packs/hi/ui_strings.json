@@ -1,0 +1,23 @@
+{
+  "lang_code": "hi",
+  "strings": {
+    "app.title": "लिंगुआफ़ोर्ज (LinguaForge)",
+    "app.subtitle": "ऑफ़लाइन सार्वभौमिक भाषा इंजन",
+    "label.ui_lang": "ऐप की भाषा",
+    "label.target_lang": "अनुवाद भाषा",
+    "nav.course": "1 घंटे का क्रैश कोर्स",
+    "nav.dictionary": "शब्दकोश और अनुवाद",
+    "nav.grammar": "व्याकरण नियम और जांच",
+    "nav.builder": "वाक्य निर्माता",
+    "nav.chat": "द्विभाषी चैट",
+    "btn.translate": "ऑफ़लाइन अनुवाद करें",
+    "btn.search": "शब्दकोश खोजें",
+    "btn.validate": "व्याकरण जांचें",
+    "btn.build": "सही वाक्य बनाएं",
+    "btn.create_room": "1-बार कुंजी रूम बनाएं",
+    "btn.join_room": "कुंजी से जुड़ें",
+    "status.offline_ready": "100% ऑफ़लाइन तैयार",
+    "verdict.valid": "व्याकरण की दृष्टि से सही",
+    "verdict.invalid": "वाक्य संरचना में त्रुटि"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "pack_version": "0.1.0",
+  "lang_code": "hi-Latn",
+  "bcp47": "hi-Latn",
+  "name_native": "Hinglish (Roman Hindi)",
+  "name_en": "Hinglish",
+  "script": "Latn",
+  "direction": "ltr",
+  "capabilities": {
+    "ui": true,
+    "target": true,
+    "grammar_validator": false,
+    "sentence_builder": false
+  },
+  "fallback_chain": ["hi", "en"],
+  "translation_backends": {
+    "argos_code": "hi"
+  }
+}

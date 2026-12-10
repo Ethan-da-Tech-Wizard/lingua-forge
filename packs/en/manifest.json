@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "pack_version": "0.1.0",
+  "lang_code": "en",
+  "bcp47": "en-US",
+  "name_native": "English",
+  "name_en": "English",
+  "script": "Latn",
+  "direction": "ltr",
+  "capabilities": {
+    "ui": true,
+    "target": true,
+    "grammar_validator": true,
+    "sentence_builder": true
+  },
+  "fallback_chain": [],
+  "translation_backends": {
+    "argos_code": "en"
+  }
+}
