@@ -1,0 +1,16 @@
+[package]
+name = "lingua-forge"
+version = "0.2.0"
+edition = "2021"
+description = "Native GPU-rendered Rust desktop language engine: 1-hour Hindi crash course, 39k+ FTS5 dictionary, deterministic grammar-law validator, sentence builder, and P2P 1-use-key bilingual chat."
+license = "MIT"
+
+[dependencies]
+slint = "1.19.1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+rand = "0.8"
+
+[build-dependencies]
+slint-build = "1.19.1"

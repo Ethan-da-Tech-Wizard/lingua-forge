@@ -1,9 +1,5 @@
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-.pytest_cache/
+target/
 data/downloads/
-packs/*/lexicon_full.sqlite
+
 *.log
-.DS_Store
+packs/*/lexicon_full.sqlite

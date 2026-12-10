@@ -48,3 +48,18 @@ This document records every major architectural, tooling, security, and data-sou
 ### D-009: Universal Multi-Language Pack Schema (`packs/<bcp47>/`)
 - **Decision:** Separate `ui_lang` (operational interface language) from `target_lang` (translation/learning language) and store all language assets in self-contained `packs/<bcp47>/` directories.
 - **Why:** Adding Spanish, Japanese, Arabic, French, or any other language requires zero core engine rewrites—just dropping a new pack folder with `manifest.json`, `ui_strings.json`, `grammar_laws.json`, `sentence_rules.json`, `lexicon.sqlite`, and optional `courses/<src>_to_<dst>/`.
+
+---
+## v0.2 rewrite decisions (supersede D-001, D-002, D-005, D-006 above)
+
+### D-010: Native desktop, not localhost web
+User rejected the FastAPI + HTML/CSS design. The app is now a single native binary. Old Python backend, frontend and scripts were deleted.
+
+### D-011: Rust + Slint
+Chosen for native GPU rendering, declarative UI, and mature text shaping (Devanagari). Alternatives considered from a web search and crates.io versions only (not prototyped): GPUI, Floem, Xilem, Freya, Makepad. Revisit if the look is not good enough.
+
+### D-012: Argos neural MT dropped for now
+It is Python/CTranslate2. Rather than ship a Python dependency, v0.2 uses a phrasebook plus dictionary word-by-word translation and labels the engine in the UI. Re-adding offline neural MT in Rust is the top item in HANDOFF.md.
+
+### D-013: One-use key = listener is closed after first valid join
+Stronger than a flag: after the first guest succeeds the TCP listener is dropped. Traffic is not encrypted yet.

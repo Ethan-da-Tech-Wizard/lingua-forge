@@ -1,0 +1,219 @@
+import { Button, LineEdit, ComboBox, ScrollView, CheckBox } from "std-widgets.slint";
+
+component Nav inherits Rectangle {
+    in property <string> label;
+    in property <bool> active;
+    callback clicked;
+    height: 46px;
+    border-radius: 10px;
+    background: active ? #e8a33d : (ta.has-hover ? #2a2623 : transparent);
+    Text {
+        text: root.label;
+        color: root.active ? #1a1612 : #efe6d8;
+        font-size: 16px;
+        font-weight: 600;
+        x: 16px;
+        vertical-alignment: center;
+    }
+    ta := TouchArea { clicked => { root.clicked(); } }
+}
+
+component Card inherits Rectangle {
+    background: #221e1a;
+    border-radius: 14px;
+    border-width: 1px;
+    border-color: #3a332c;
+}
+
+component Heading inherits Text {
+    color: #f6efe3;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+component Body inherits Text {
+    color: #d9cfbf;
+    font-size: 17px;
+    wrap: word-wrap;
+}
+
+export component App inherits Window {
+    title: "LinguaForge";
+    preferred-width: 1180px;
+    preferred-height: 780px;
+    min-width: 900px;
+    min-height: 600px;
+    background: #171411;
+    default-font-family: "Noto Sans Devanagari";
+
+    in-out property <int> tab: 0;
+    in-out property <int> ui-lang-index: 0;
+    in-out property <string> status: "";
+
+    in-out property <string> course-text;
+    in-out property <string> ime-out: "नमस्ते";
+    in-out property <string> tx-result;
+    in-out property <string> dict-result;
+    in-out property <string> dict-count;
+    in-out property <string> laws-text;
+    in-out property <string> check-result;
+    in-out property <string> build-result;
+    in-out property <string> local-log;
+    in-out property <string> room-info;
+    in-out property <string> room-log;
+
+    callback ime(string);
+    callback do-translate(string, int, int);
+    callback do-search(string);
+    callback do-check(string, int);
+    callback do-build(string, string, string, int, int, bool, bool);
+    callback ui-lang-changed(int);
+    callback laws-lang-changed(int);
+    callback local-send(string, int, int);
+    callback host-room(string, int);
+    callback join-room(string, string, string, int);
+    callback room-send(string);
+
+    HorizontalLayout {
+        Rectangle {
+            width: 250px;
+            background: #1d1915;
+            VerticalLayout {
+                padding: 18px;
+                spacing: 6px;
+                alignment: start;
+                Text { text: "LinguaForge"; color: #e8a33d; font-size: 28px; font-weight: 800; }
+                Text { text: "offline language engine"; color: #9c917f; font-size: 13px; }
+                Rectangle { height: 18px; }
+                Nav { label: "Crash course"; active: root.tab == 0; clicked => { root.tab = 0; } }
+                Nav { label: "Dictionary & translate"; active: root.tab == 1; clicked => { root.tab = 1; } }
+                Nav { label: "Grammar laws"; active: root.tab == 2; clicked => { root.tab = 2; } }
+                Nav { label: "Sentence builder"; active: root.tab == 3; clicked => { root.tab = 3; } }
+                Nav { label: "Chat"; active: root.tab == 4; clicked => { root.tab = 4; } }
+                Rectangle { height: 16px; }
+                Text { text: "App language"; color: #9c917f; font-size: 13px; }
+                ComboBox {
+                    model: ["English", "हिन्दी", "Hinglish"];
+                    current-index <=> root.ui-lang-index;
+                    selected => { root.ui-lang-changed(root.ui-lang-index); }
+                }
+            }
+        }
+
+        Rectangle {
+            VerticalLayout {
+                padding: 26px;
+                spacing: 14px;
+
+                if root.tab == 0 : VerticalLayout {
+                    spacing: 14px;
+                    Heading { text: "1-hour Hindi crash course (English → Hindi)"; }
+                    Card {
+                        height: 130px;
+                        VerticalLayout {
+                            padding: 16px;
+                            spacing: 8px;
+                            Body { text: "Type Hindi by sound. Try: main paani peeta hoon."; }
+                            ime-in := LineEdit {
+                                placeholder-text: "type phonetically…";
+                                font-size: 18px;
+                                edited(t) => { root.ime(t); }
+                            }
+                            Text { text: root.ime-out; color: #e8a33d; font-size: 30px; }
+                        }
+                    }
+                    Card {
+                        ScrollView {
+                            Body { x: 16px; y: 12px; width: parent.width - 32px; text: root.course-text; }
+                        }
+                    }
+                }
+
+                if root.tab == 1 : VerticalLayout {
+                    spacing: 12px;
+                    Heading { text: "Translate & dictionary"; }
+                    HorizontalLayout {
+                        spacing: 10px;
+                        tx-from := ComboBox { model: ["English", "हिन्दी", "Hinglish"]; current-index: 1; }
+                        tx-to := ComboBox { model: ["English", "हिन्दी", "Hinglish"]; current-index: 0; }
+                    }
+                    tx-in := LineEdit { placeholder-text: "text to translate"; font-size: 18px; accepted(t) => { root.do-translate(t, tx-from.current-index, tx-to.current-index); } }
+                    Button { text: "Translate"; clicked => { root.do-translate(tx-in.text, tx-from.current-index, tx-to.current-index); } }
+                    Card { height: 90px; Body { x: 16px; y: 10px; width: parent.width - 32px; text: root.tx-result; } }
+                    Text { text: root.dict-count; color: #9c917f; font-size: 13px; }
+                    d-in := LineEdit { placeholder-text: "search: किताब / kitaab / book"; font-size: 18px; accepted(t) => { root.do-search(t); } }
+                    Button { text: "Search dictionary"; clicked => { root.do-search(d-in.text); } }
+                    Card { ScrollView { Body { x: 16px; y: 10px; width: parent.width - 32px; text: root.dict-result; } } }
+                }
+
+                if root.tab == 2 : VerticalLayout {
+                    spacing: 12px;
+                    Heading { text: "Grammar laws & checker"; }
+                    HorizontalLayout {
+                        spacing: 10px;
+                        chk-lang := ComboBox { model: ["Hindi", "English"]; current-index: 0; }
+                        laws-lang := ComboBox { model: ["Hindi laws", "English laws"]; current-index: 0; selected => { root.laws-lang-changed(laws-lang.current-index); } }
+                    }
+                    chk-in := LineEdit { placeholder-text: "e.g. मैं को पानी चाहिए / He no go"; font-size: 18px; accepted(t) => { root.do-check(t, chk-lang.current-index); } }
+                    Button { text: "Check grammar"; clicked => { root.do-check(chk-in.text, chk-lang.current-index); } }
+                    Card { height: 200px; ScrollView { Body { x: 16px; y: 10px; width: parent.width - 32px; text: root.check-result; } } }
+                    Card { ScrollView { Body { x: 16px; y: 10px; width: parent.width - 32px; text: root.laws-text; } } }
+                }
+
+                if root.tab == 3 : VerticalLayout {
+                    spacing: 12px;
+                    Heading { text: "Sentence builder (Hindi)"; }
+                    HorizontalLayout {
+                        spacing: 10px;
+                        b-subj := ComboBox { model: ["मैं", "तुम", "आप", "हम", "वह", "वे"]; }
+                        b-verb := ComboBox { model: ["पी", "खा", "पढ़", "लिख", "बोल", "सीख", "जा"]; }
+                        b-tense := ComboBox { model: ["present habitual", "present continuous", "future"]; }
+                        b-gender := ComboBox { model: ["masculine", "feminine"]; }
+                    }
+                    b-obj := LineEdit { text: "पानी"; font-size: 18px; }
+                    HorizontalLayout {
+                        spacing: 16px;
+                        b-neg := CheckBox { text: "negative"; }
+                        b-q := CheckBox { text: "question"; }
+                    }
+                    Button {
+                        text: "Build";
+                        clicked => {
+                            root.do-build(b-subj.current-value, b-verb.current-value, b-obj.text, b-tense.current-index, b-gender.current-index, b-neg.checked, b-q.checked);
+                        }
+                    }
+                    Card { Body { x: 16px; y: 10px; width: parent.width - 32px; text: root.build-result; } }
+                }
+
+                if root.tab == 4 : VerticalLayout {
+                    spacing: 10px;
+                    Heading { text: "Chat"; }
+                    Body { text: "Same device: two people, two languages."; }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        la := ComboBox { model: ["English", "हिन्दी", "Hinglish"]; current-index: 0; }
+                        lb := ComboBox { model: ["English", "हिन्दी", "Hinglish"]; current-index: 1; }
+                    }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        ia := LineEdit { placeholder-text: "Person A"; font-size: 17px; accepted(t) => { root.local-send(t, 0, la.current-index * 10 + lb.current-index); ia.text = ""; } }
+                        ib := LineEdit { placeholder-text: "Person B"; font-size: 17px; accepted(t) => { root.local-send(t, 1, la.current-index * 10 + lb.current-index); ib.text = ""; } }
+                    }
+                    Card { height: 140px; ScrollView { Body { x: 12px; y: 8px; width: parent.width - 24px; text: root.local-log; } } }
+                    Body { text: "LAN room with a one-use key (not encrypted yet)."; }
+                    HorizontalLayout {
+                        spacing: 8px;
+                        rl := ComboBox { model: ["English", "हिन्दी", "Hinglish"]; }
+                        Button { text: "Host a room"; clicked => { root.host-room("Host", rl.current-index); } }
+                        r-addr := LineEdit { placeholder-text: "host ip:port"; }
+                        r-key := LineEdit { placeholder-text: "LF-XXXX-XXXX-XXXX"; }
+                        Button { text: "Join"; clicked => { root.join-room(r-addr.text, r-key.text, "Guest", rl.current-index); } }
+                    }
+                    Text { text: root.room-info; color: #e8a33d; font-size: 18px; wrap: word-wrap; }
+                    Card { ScrollView { Body { x: 12px; y: 8px; width: parent.width - 24px; text: root.room-log; } } }
+                    rm-in := LineEdit { placeholder-text: "message"; font-size: 17px; accepted(t) => { root.room-send(t); rm-in.text = ""; } }
+                }
+            }
+        }
+    }
+}
